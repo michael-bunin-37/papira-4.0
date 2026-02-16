@@ -1,0 +1,16 @@
+import {cn} from "@/shared/helpers/common.helpers"
+import {IconBaseProps} from "react-icons/lib"
+import {TbLoader2} from "react-icons/tb"
+
+export const Loader = ({className, size = 16, ...props}: IconBaseProps) => {
+	return (
+		<TbLoader2
+			className={cn(
+				"animate-[spin_750ms_linear_infinite] text-gray-900 dark:text-gray-50",
+				className,
+			)}
+			size={size}
+			{...props}
+		/>
+	)
+}

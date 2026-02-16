@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@theme {
+	--font-sans: var(--font-montserrat);
+	--font-montserrat: var(--font-montserrat);
+	--font-rubik: var(--font-rubik);
+}
+
+body {
+	@apply font-montserrat text-gray-950 antialiased;
+}
